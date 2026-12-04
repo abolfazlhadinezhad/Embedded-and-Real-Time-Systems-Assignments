@@ -1,0 +1,19 @@
+test_a_single_task_finishes_exactly_at_its_deadline (test_edf.EDFSchedulingTests.test_a_single_task_finishes_exactly_at_its_deadline) ... ok
+test_b_preemption_and_equal_deadline_tie_breaking (test_edf.EDFSchedulingTests.test_b_preemption_and_equal_deadline_tie_breaking) ... ok
+test_c_unfinished_task_runs_to_completion_after_deadline (test_edf.EDFSchedulingTests.test_c_unfinished_task_runs_to_completion_after_deadline) ... ok
+test_completion_after_deadline_is_late_but_exact_completion_is_not (test_edf.EDFSchedulingTests.test_completion_after_deadline_is_late_but_exact_completion_is_not) ... ok
+test_d_multiple_idle_intervals_are_merged (test_edf.EDFSchedulingTests.test_d_multiple_idle_intervals_are_merged) ... ok
+test_different_release_times_and_preemption_at_release_boundary (test_edf.EDFSchedulingTests.test_different_release_times_and_preemption_at_release_boundary) ... ok
+test_formatting_of_no_late_tasks_has_only_zero_on_final_line (test_edf.EDFSchedulingTests.test_formatting_of_no_late_tasks_has_only_zero_on_final_line) ... ok
+test_idle_from_time_zero_is_merged (test_edf.EDFSchedulingTests.test_idle_from_time_zero_is_merged) ... ok
+test_late_list_uses_original_order_not_deadline_order (test_edf.EDFSchedulingTests.test_late_list_uses_original_order_not_deadline_order) ... ok
+test_maximum_deadline_and_nonzero_release (test_edf.EDFSchedulingTests.test_maximum_deadline_and_nonzero_release) ... ok
+test_maximum_task_count_and_execution_time (test_edf.EDFSchedulingTests.test_maximum_task_count_and_execution_time) ... ok
+test_official_sample_exact_cli_output (test_edf.EDFSchedulingTests.test_official_sample_exact_cli_output) ... ok
+test_several_late_tasks_are_listed_in_task_number_order (test_edf.EDFSchedulingTests.test_several_late_tasks_are_listed_in_task_number_order) ... ok
+test_simultaneously_released_jobs_use_deadline_then_number (test_edf.EDFSchedulingTests.test_simultaneously_released_jobs_use_deadline_then_number) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.029s
+
+OK
