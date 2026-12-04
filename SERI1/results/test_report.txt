@@ -1,0 +1,15 @@
+test_completion_times_stay_in_original_task_order (test_wrr.WeightedRoundRobinTests.test_completion_times_stay_in_original_task_order) ... ok
+test_consecutive_turns_are_not_merged (test_wrr.WeightedRoundRobinTests.test_consecutive_turns_are_not_merged) ... ok
+test_different_weights (test_wrr.WeightedRoundRobinTests.test_different_weights) ... ok
+test_identical_weights (test_wrr.WeightedRoundRobinTests.test_identical_weights) ... ok
+test_maximum_constraints (test_wrr.WeightedRoundRobinTests.test_maximum_constraints) ... ok
+test_minimum_constraints (test_wrr.WeightedRoundRobinTests.test_minimum_constraints) ... ok
+test_original_sample_and_command_line_output (test_wrr.WeightedRoundRobinTests.test_original_sample_and_command_line_output) ... ok
+test_single_task_keeps_weighted_turns (test_wrr.WeightedRoundRobinTests.test_single_task_keeps_weighted_turns) ... ok
+test_weight_equal_to_execution_time (test_wrr.WeightedRoundRobinTests.test_weight_equal_to_execution_time) ... ok
+test_weight_greater_than_execution_time (test_wrr.WeightedRoundRobinTests.test_weight_greater_than_execution_time) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.028s
+
+OK
